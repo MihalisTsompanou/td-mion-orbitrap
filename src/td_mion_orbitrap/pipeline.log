@@ -1,0 +1,1266 @@
+2025-07-03 16:48:46,791 INFO: === Starting parallel processing ===
+2025-07-03 16:48:49,654 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:48:49,662 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:48:49,662 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:48:49,662 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:48:49,662 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:48:49,662 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:48:49,662 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:48:49,662 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:48:49,662 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:48:49,662 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:48:49,703 INFO: === Pipeline complete ===
+2025-07-03 16:52:02,606 INFO: === Starting parallel processing ===
+2025-07-03 16:52:05,423 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:52:05,423 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:52:05,423 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:52:05,423 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:52:05,423 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:52:05,423 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:52:05,423 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:52:05,423 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:52:05,423 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:52:05,423 ERROR: Error in sample task: A process in the process pool was terminated abruptly while the future was running or pending.
+2025-07-03 16:52:05,455 INFO: === Pipeline complete ===
+2025-07-03 16:54:34,683 INFO: === Starting parallel processing ===
+2025-07-03 16:54:44,343 INFO: === Processing sample 20250702_CyI_S1.1_15min_direct_AMNO.mzML ===
+2025-07-03 16:54:44,351 INFO: Indexed sample: 20250702_CyI_S1.1_15min_direct_AMNO.mzML.gz
+2025-07-03 16:54:44,351 INFO: Sample charger baseline = 2175147.5
+2025-07-03 16:54:44,351 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 16:54:44,351 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 16:54:44,351 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000718
+2025-07-03 16:54:44,351 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 16:54:44,351 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 16:54:44,351 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000031
+2025-07-03 16:54:44,351 INFO: Subtracted blank for Iodic Acid
+2025-07-03 16:54:44,351 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 16:54:44,351 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000000
+2025-07-03 16:54:44,351 INFO: Subtracted blank for Malonic Acid
+2025-07-03 16:54:44,351 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 16:54:44,351 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.001248
+2025-07-03 16:54:44,351 INFO: Subtracted blank for Nitrophenol
+2025-07-03 16:54:44,351 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 16:54:44,351 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000147
+2025-07-03 16:54:44,351 INFO: Subtracted blank for Acetic Acid
+2025-07-03 16:54:44,351 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 16:54:44,351 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: -0.060173
+2025-07-03 16:54:44,351 INFO: Exported spectra & peaks for 20250702_CyI_S1.1_15min_direct_AMNO.mzML
+2025-07-03 16:54:44,351 INFO: Saved KMD plot: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_kmd.png
+2025-07-03 16:54:49,904 INFO: === Processing sample 20250702_CyI_S1.2_15min_direct_AMNO.mzML ===
+2025-07-03 16:54:49,912 INFO: Indexed sample: 20250702_CyI_S1.2_15min_direct_AMNO.mzML.gz
+2025-07-03 16:54:49,912 INFO: Sample charger baseline = 6560885.4
+2025-07-03 16:54:49,912 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 16:54:49,912 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 16:54:49,912 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000645
+2025-07-03 16:54:49,912 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 16:54:49,912 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 16:54:49,912 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000000
+2025-07-03 16:54:49,912 INFO: Subtracted blank for Iodic Acid
+2025-07-03 16:54:49,912 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 16:54:49,921 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000000
+2025-07-03 16:54:49,921 INFO: Subtracted blank for Malonic Acid
+2025-07-03 16:54:49,921 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 16:54:49,921 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000090
+2025-07-03 16:54:49,921 INFO: Subtracted blank for Nitrophenol
+2025-07-03 16:54:49,921 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 16:54:49,921 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: -0.000466
+2025-07-03 16:54:49,921 INFO: Subtracted blank for Acetic Acid
+2025-07-03 16:54:49,921 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 16:54:49,921 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.017504
+2025-07-03 16:54:49,921 INFO: Exported spectra & peaks for 20250702_CyI_S1.2_15min_direct_AMNO.mzML
+2025-07-03 16:54:49,921 INFO: Saved KMD plot: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_kmd.png
+2025-07-03 16:54:53,838 INFO: === Processing sample 20250702_CyI_S2.1_30min_direct_AMNO.mzML ===
+2025-07-03 16:54:53,838 INFO: Indexed sample: 20250702_CyI_S2.1_30min_direct_AMNO.mzML.gz
+2025-07-03 16:54:53,838 INFO: Sample charger baseline = 8070242.0
+2025-07-03 16:54:53,838 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 16:54:53,838 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 16:54:53,838 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.001045
+2025-07-03 16:54:53,838 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 16:54:53,838 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 16:54:53,838 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.000005
+2025-07-03 16:54:53,838 INFO: Subtracted blank for Iodic Acid
+2025-07-03 16:54:53,838 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 16:54:53,838 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.000000
+2025-07-03 16:54:53,838 INFO: Subtracted blank for Malonic Acid
+2025-07-03 16:54:53,838 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 16:54:53,838 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: -0.000022
+2025-07-03 16:54:53,838 INFO: Subtracted blank for Nitrophenol
+2025-07-03 16:54:53,846 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 16:54:53,846 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: -0.000474
+2025-07-03 16:54:53,846 INFO: Subtracted blank for Acetic Acid
+2025-07-03 16:54:53,846 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 16:54:53,846 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.004010
+2025-07-03 16:54:53,846 INFO: Exported spectra & peaks for 20250702_CyI_S2.1_30min_direct_AMNO.mzML
+2025-07-03 16:54:53,846 INFO: Saved KMD plot: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_kmd.png
+2025-07-03 16:54:55,969 INFO: === Processing sample 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML ===
+2025-07-03 16:54:55,969 INFO: Indexed sample: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML.gz
+2025-07-03 16:54:55,969 INFO: Sample charger baseline = 2353738.1
+2025-07-03 16:54:55,969 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 16:54:55,969 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Sulfuric_Acid.csv
+2025-07-03 16:54:55,969 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.001225
+2025-07-03 16:54:55,969 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 16:54:55,969 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Methanesulfonic_Acid.csv
+2025-07-03 16:54:55,969 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.000089
+2025-07-03 16:54:55,969 INFO: Subtracted blank for Iodic Acid
+2025-07-03 16:54:55,977 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Iodic_Acid.csv
+2025-07-03 16:54:55,977 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.000000
+2025-07-03 16:54:55,977 INFO: Subtracted blank for Malonic Acid
+2025-07-03 16:54:55,977 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Malonic_Acid.csv
+2025-07-03 16:54:56,043 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: -0.000014
+2025-07-03 16:54:56,108 INFO: Subtracted blank for Nitrophenol
+2025-07-03 16:54:56,189 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Nitrophenol.csv
+2025-07-03 16:54:56,246 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: -0.000366
+2025-07-03 16:54:56,246 INFO: Subtracted blank for Acetic Acid
+2025-07-03 16:54:56,279 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Acetic_Acid.csv
+2025-07-03 16:54:56,279 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.003058
+2025-07-03 16:54:56,279 INFO: Exported spectra & peaks for 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML
+2025-07-03 16:54:56,279 INFO: Saved KMD plot: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_kmd.png
+2025-07-03 16:54:57,882 INFO: === Processing sample 20250702_CyI_S4.2_120min_direct_AMNO.mzML ===
+2025-07-03 16:54:57,882 INFO: Indexed sample: 20250702_CyI_S4.2_120min_direct_AMNO.mzML.gz
+2025-07-03 16:54:57,882 INFO: Sample charger baseline = 0.0
+2025-07-03 16:54:57,882 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 16:54:57,882 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 16:54:57,882 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-03 16:54:57,882 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 16:54:57,882 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 16:54:57,882 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-03 16:54:57,882 INFO: Subtracted blank for Iodic Acid
+2025-07-03 16:54:57,882 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 16:54:57,882 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-03 16:54:57,882 INFO: Subtracted blank for Malonic Acid
+2025-07-03 16:54:57,882 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 16:54:57,882 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-03 16:54:57,882 INFO: Subtracted blank for Nitrophenol
+2025-07-03 16:54:57,882 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 16:54:57,882 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-03 16:54:57,882 INFO: Subtracted blank for Acetic Acid
+2025-07-03 16:54:57,882 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 16:54:57,882 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-03 16:54:57,882 INFO: Exported spectra & peaks for 20250702_CyI_S4.2_120min_direct_AMNO.mzML
+2025-07-03 16:54:57,882 INFO: Saved KMD plot: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_kmd.png
+2025-07-03 16:54:58,446 INFO: === Processing sample 20250702_CyI_S4.1_120min_direct_AMNO.mzML ===
+2025-07-03 16:54:58,446 INFO: Indexed sample: 20250702_CyI_S4.1_120min_direct_AMNO.mzML.gz
+2025-07-03 16:54:58,446 INFO: Sample charger baseline = 7375921.2
+2025-07-03 16:54:58,446 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 16:54:58,446 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 16:54:58,446 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.000387
+2025-07-03 16:54:58,446 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 16:54:58,446 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 16:54:58,446 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.003787
+2025-07-03 16:54:58,446 INFO: Subtracted blank for Iodic Acid
+2025-07-03 16:54:58,446 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 16:54:58,446 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.000000
+2025-07-03 16:54:58,446 INFO: Subtracted blank for Malonic Acid
+2025-07-03 16:54:58,446 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 16:54:58,446 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: -0.000030
+2025-07-03 16:54:58,446 INFO: Subtracted blank for Nitrophenol
+2025-07-03 16:54:58,446 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 16:54:58,446 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: -0.000486
+2025-07-03 16:54:58,446 INFO: Subtracted blank for Acetic Acid
+2025-07-03 16:54:58,446 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 16:54:58,446 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.003344
+2025-07-03 16:54:58,446 INFO: Exported spectra & peaks for 20250702_CyI_S4.1_120min_direct_AMNO.mzML
+2025-07-03 16:54:58,446 INFO: Saved KMD plot: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_kmd.png
+2025-07-03 16:54:59,358 INFO: === Processing sample 20250702_CyI_S3.1_60min_direct_AMNO.mzML ===
+2025-07-03 16:54:59,358 INFO: Indexed sample: 20250702_CyI_S3.1_60min_direct_AMNO.mzML.gz
+2025-07-03 16:54:59,358 INFO: Sample charger baseline = 46942.3
+2025-07-03 16:54:59,358 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 16:54:59,358 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 16:54:59,358 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.072205
+2025-07-03 16:54:59,358 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 16:54:59,358 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 16:54:59,358 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.329629
+2025-07-03 16:54:59,358 INFO: Subtracted blank for Iodic Acid
+2025-07-03 16:54:59,358 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 16:54:59,358 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.000000
+2025-07-03 16:54:59,358 INFO: Subtracted blank for Malonic Acid
+2025-07-03 16:54:59,358 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 16:54:59,358 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.043992
+2025-07-03 16:54:59,358 INFO: Subtracted blank for Nitrophenol
+2025-07-03 16:54:59,358 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 16:54:59,358 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.008628
+2025-07-03 16:54:59,358 INFO: Subtracted blank for Acetic Acid
+2025-07-03 16:54:59,358 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 16:54:59,358 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.349344
+2025-07-03 16:54:59,358 INFO: Exported spectra & peaks for 20250702_CyI_S3.1_60min_direct_AMNO.mzML
+2025-07-03 16:54:59,358 INFO: Saved KMD plot: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_kmd.png
+2025-07-03 16:54:59,616 INFO: === Processing sample 20250702_CyI_S5.1_180min_direct_AMNO.mzML ===
+2025-07-03 16:54:59,616 INFO: Indexed sample: 20250702_CyI_S5.1_180min_direct_AMNO.mzML.gz
+2025-07-03 16:54:59,616 INFO: Sample charger baseline = 0.0
+2025-07-03 16:54:59,616 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 16:54:59,616 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 16:54:59,616 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-03 16:54:59,616 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 16:54:59,616 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 16:54:59,616 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-03 16:54:59,616 INFO: Subtracted blank for Iodic Acid
+2025-07-03 16:54:59,616 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 16:54:59,616 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-03 16:54:59,616 INFO: Subtracted blank for Malonic Acid
+2025-07-03 16:54:59,616 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 16:54:59,616 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-03 16:54:59,616 INFO: Subtracted blank for Nitrophenol
+2025-07-03 16:54:59,616 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 16:54:59,616 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-03 16:54:59,616 INFO: Subtracted blank for Acetic Acid
+2025-07-03 16:54:59,616 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 16:54:59,616 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-03 16:54:59,616 INFO: Exported spectra & peaks for 20250702_CyI_S5.1_180min_direct_AMNO.mzML
+2025-07-03 16:54:59,616 INFO: Saved KMD plot: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_kmd.png
+2025-07-03 16:55:00,531 INFO: === Processing sample 20250702_CyI_S3.2_60min_direct_AMNO.mzML ===
+2025-07-03 16:55:00,531 INFO: Indexed sample: 20250702_CyI_S3.2_60min_direct_AMNO.mzML.gz
+2025-07-03 16:55:00,531 INFO: Sample charger baseline = 0.0
+2025-07-03 16:55:00,531 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 16:55:00,531 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 16:55:00,531 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-03 16:55:00,531 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 16:55:00,531 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 16:55:00,531 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-03 16:55:00,531 INFO: Subtracted blank for Iodic Acid
+2025-07-03 16:55:00,531 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 16:55:00,531 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-03 16:55:00,531 INFO: Subtracted blank for Malonic Acid
+2025-07-03 16:55:00,531 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 16:55:00,531 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-03 16:55:00,531 INFO: Subtracted blank for Nitrophenol
+2025-07-03 16:55:00,531 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 16:55:00,531 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-03 16:55:00,531 INFO: Subtracted blank for Acetic Acid
+2025-07-03 16:55:00,531 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 16:55:00,531 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-03 16:55:00,531 INFO: Exported spectra & peaks for 20250702_CyI_S3.2_60min_direct_AMNO.mzML
+2025-07-03 16:55:00,531 INFO: Saved KMD plot: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_kmd.png
+2025-07-03 16:55:02,336 INFO: === Processing sample 20250702_CyI_S5.2_180min_direct_AMNO.mzML ===
+2025-07-03 16:55:02,336 INFO: Indexed sample: 20250702_CyI_S5.2_180min_direct_AMNO.mzML.gz
+2025-07-03 16:55:02,336 INFO: Sample charger baseline = 0.0
+2025-07-03 16:55:02,336 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 16:55:02,336 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 16:55:02,336 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-03 16:55:02,336 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 16:55:02,336 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 16:55:02,336 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-03 16:55:02,336 INFO: Subtracted blank for Iodic Acid
+2025-07-03 16:55:02,336 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 16:55:02,336 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-03 16:55:02,336 INFO: Subtracted blank for Malonic Acid
+2025-07-03 16:55:02,336 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 16:55:02,336 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-03 16:55:02,336 INFO: Subtracted blank for Nitrophenol
+2025-07-03 16:55:02,336 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 16:55:02,336 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-03 16:55:02,336 INFO: Subtracted blank for Acetic Acid
+2025-07-03 16:55:02,336 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 16:55:02,336 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-03 16:55:02,336 INFO: Exported spectra & peaks for 20250702_CyI_S5.2_180min_direct_AMNO.mzML
+2025-07-03 16:55:02,336 INFO: Saved KMD plot: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_kmd.png
+2025-07-03 16:55:02,923 INFO: === Pipeline complete ===
+2025-07-03 17:04:05,972 INFO: === Starting parallel processing ===
+2025-07-03 17:04:20,851 INFO: === Processing sample 20250702_CyI_S1.1_15min_direct_AMNO.mzML ===
+2025-07-03 17:04:21,926 INFO: Indexed sample: 20250702_CyI_S1.1_15min_direct_AMNO.mzML.gz
+2025-07-03 17:04:21,926 INFO: Sample charger baseline = 2175147.5
+2025-07-03 17:04:21,934 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 17:04:21,934 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 17:04:21,934 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000718
+2025-07-03 17:04:21,934 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 17:04:21,934 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 17:04:21,934 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000031
+2025-07-03 17:04:21,934 INFO: Subtracted blank for Iodic Acid
+2025-07-03 17:04:21,934 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 17:04:21,934 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000000
+2025-07-03 17:04:21,934 INFO: Subtracted blank for Malonic Acid
+2025-07-03 17:04:21,934 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 17:04:21,934 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.001248
+2025-07-03 17:04:21,934 INFO: Subtracted blank for Nitrophenol
+2025-07-03 17:04:21,934 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 17:04:21,934 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000147
+2025-07-03 17:04:21,934 INFO: Subtracted blank for Acetic Acid
+2025-07-03 17:04:21,934 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 17:04:21,934 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: -0.060173
+2025-07-03 17:04:21,934 INFO: Exported spectra & peaks for 20250702_CyI_S1.1_15min_direct_AMNO.mzML
+2025-07-03 17:04:21,934 INFO: Saved KMD plot: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_kmd.png
+2025-07-03 17:04:21,934 INFO: === Processing sample 20250702_CyI_S1.2_15min_direct_AMNO.mzML ===
+2025-07-03 17:04:21,934 INFO: Indexed sample: 20250702_CyI_S1.2_15min_direct_AMNO.mzML.gz
+2025-07-03 17:04:21,934 INFO: Sample charger baseline = 6560885.4
+2025-07-03 17:04:21,934 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 17:04:21,934 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 17:04:21,942 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000645
+2025-07-03 17:04:21,942 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 17:04:21,942 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 17:04:21,942 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000000
+2025-07-03 17:04:21,942 INFO: Subtracted blank for Iodic Acid
+2025-07-03 17:04:21,942 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 17:04:21,942 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000000
+2025-07-03 17:04:21,942 INFO: Subtracted blank for Malonic Acid
+2025-07-03 17:04:21,942 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 17:04:21,942 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000090
+2025-07-03 17:04:21,942 INFO: Subtracted blank for Nitrophenol
+2025-07-03 17:04:21,942 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 17:04:21,942 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: -0.000466
+2025-07-03 17:04:21,942 INFO: Subtracted blank for Acetic Acid
+2025-07-03 17:04:21,942 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 17:04:21,942 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.017504
+2025-07-03 17:04:21,942 INFO: Exported spectra & peaks for 20250702_CyI_S1.2_15min_direct_AMNO.mzML
+2025-07-03 17:04:21,942 INFO: Saved KMD plot: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_kmd.png
+2025-07-03 17:04:25,848 INFO: === Processing sample 20250702_CyI_S2.1_30min_direct_AMNO.mzML ===
+2025-07-03 17:04:25,856 INFO: Indexed sample: 20250702_CyI_S2.1_30min_direct_AMNO.mzML.gz
+2025-07-03 17:04:25,856 INFO: Sample charger baseline = 8070242.0
+2025-07-03 17:04:25,856 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 17:04:25,856 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 17:04:25,856 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.001045
+2025-07-03 17:04:25,856 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 17:04:25,856 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 17:04:25,856 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.000005
+2025-07-03 17:04:25,856 INFO: Subtracted blank for Iodic Acid
+2025-07-03 17:04:25,856 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 17:04:25,856 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.000000
+2025-07-03 17:04:25,856 INFO: Subtracted blank for Malonic Acid
+2025-07-03 17:04:25,856 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 17:04:25,856 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: -0.000022
+2025-07-03 17:04:25,856 INFO: Subtracted blank for Nitrophenol
+2025-07-03 17:04:25,856 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 17:04:25,856 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: -0.000474
+2025-07-03 17:04:25,856 INFO: Subtracted blank for Acetic Acid
+2025-07-03 17:04:25,856 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 17:04:25,856 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.004010
+2025-07-03 17:04:25,856 INFO: Exported spectra & peaks for 20250702_CyI_S2.1_30min_direct_AMNO.mzML
+2025-07-03 17:04:25,856 INFO: Saved KMD plot: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_kmd.png
+2025-07-03 17:04:27,310 INFO: === Processing sample 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML ===
+2025-07-03 17:04:27,310 INFO: Indexed sample: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML.gz
+2025-07-03 17:04:27,310 INFO: Sample charger baseline = 2353738.1
+2025-07-03 17:04:27,310 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 17:04:27,310 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Sulfuric_Acid.csv
+2025-07-03 17:04:27,310 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.001225
+2025-07-03 17:04:27,310 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 17:04:27,310 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Methanesulfonic_Acid.csv
+2025-07-03 17:04:27,310 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.000089
+2025-07-03 17:04:27,310 INFO: Subtracted blank for Iodic Acid
+2025-07-03 17:04:27,310 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Iodic_Acid.csv
+2025-07-03 17:04:27,310 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.000000
+2025-07-03 17:04:27,310 INFO: Subtracted blank for Malonic Acid
+2025-07-03 17:04:27,310 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Malonic_Acid.csv
+2025-07-03 17:04:27,310 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: -0.000014
+2025-07-03 17:04:27,310 INFO: Subtracted blank for Nitrophenol
+2025-07-03 17:04:27,310 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Nitrophenol.csv
+2025-07-03 17:04:27,310 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: -0.000366
+2025-07-03 17:04:27,310 INFO: Subtracted blank for Acetic Acid
+2025-07-03 17:04:27,310 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Acetic_Acid.csv
+2025-07-03 17:04:27,310 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.003058
+2025-07-03 17:04:27,310 INFO: Exported spectra & peaks for 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML
+2025-07-03 17:04:27,310 INFO: Saved KMD plot: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_kmd.png
+2025-07-03 17:04:28,878 INFO: === Processing sample 20250702_CyI_S4.2_120min_direct_AMNO.mzML ===
+2025-07-03 17:04:28,878 INFO: Indexed sample: 20250702_CyI_S4.2_120min_direct_AMNO.mzML.gz
+2025-07-03 17:04:28,878 INFO: Sample charger baseline = 0.0
+2025-07-03 17:04:28,878 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 17:04:28,878 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 17:04:28,878 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-03 17:04:28,878 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 17:04:28,878 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 17:04:28,878 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-03 17:04:28,878 INFO: Subtracted blank for Iodic Acid
+2025-07-03 17:04:28,878 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 17:04:28,878 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-03 17:04:28,878 INFO: Subtracted blank for Malonic Acid
+2025-07-03 17:04:28,878 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 17:04:28,878 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-03 17:04:28,878 INFO: Subtracted blank for Nitrophenol
+2025-07-03 17:04:28,878 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 17:04:28,878 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-03 17:04:28,878 INFO: Subtracted blank for Acetic Acid
+2025-07-03 17:04:28,878 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 17:04:28,878 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-03 17:04:28,878 INFO: Exported spectra & peaks for 20250702_CyI_S4.2_120min_direct_AMNO.mzML
+2025-07-03 17:04:28,878 INFO: Saved KMD plot: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_kmd.png
+2025-07-03 17:04:28,983 INFO: === Processing sample 20250702_CyI_S4.1_120min_direct_AMNO.mzML ===
+2025-07-03 17:04:29,040 INFO: Indexed sample: 20250702_CyI_S4.1_120min_direct_AMNO.mzML.gz
+2025-07-03 17:04:29,040 INFO: Sample charger baseline = 7375921.2
+2025-07-03 17:04:29,064 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 17:04:29,112 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 17:04:29,112 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.000387
+2025-07-03 17:04:29,112 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 17:04:29,146 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 17:04:29,146 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.003787
+2025-07-03 17:04:29,162 INFO: Subtracted blank for Iodic Acid
+2025-07-03 17:04:29,162 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 17:04:29,162 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.000000
+2025-07-03 17:04:29,162 INFO: Subtracted blank for Malonic Acid
+2025-07-03 17:04:29,162 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 17:04:29,170 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: -0.000030
+2025-07-03 17:04:29,170 INFO: Subtracted blank for Nitrophenol
+2025-07-03 17:04:29,170 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 17:04:29,194 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: -0.000486
+2025-07-03 17:04:29,194 INFO: Subtracted blank for Acetic Acid
+2025-07-03 17:04:29,194 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 17:04:29,194 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.003344
+2025-07-03 17:04:29,194 INFO: Exported spectra & peaks for 20250702_CyI_S4.1_120min_direct_AMNO.mzML
+2025-07-03 17:04:29,194 INFO: Saved KMD plot: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_kmd.png
+2025-07-03 17:04:29,757 INFO: === Processing sample 20250702_CyI_S3.1_60min_direct_AMNO.mzML ===
+2025-07-03 17:04:29,757 INFO: Indexed sample: 20250702_CyI_S3.1_60min_direct_AMNO.mzML.gz
+2025-07-03 17:04:29,757 INFO: Sample charger baseline = 46942.3
+2025-07-03 17:04:29,757 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 17:04:29,757 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 17:04:29,757 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.072205
+2025-07-03 17:04:29,757 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 17:04:29,757 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 17:04:29,757 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.329629
+2025-07-03 17:04:29,757 INFO: Subtracted blank for Iodic Acid
+2025-07-03 17:04:29,757 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 17:04:29,757 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.000000
+2025-07-03 17:04:29,757 INFO: Subtracted blank for Malonic Acid
+2025-07-03 17:04:29,757 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 17:04:29,757 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.043992
+2025-07-03 17:04:29,757 INFO: Subtracted blank for Nitrophenol
+2025-07-03 17:04:29,757 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 17:04:29,757 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.008628
+2025-07-03 17:04:29,757 INFO: Subtracted blank for Acetic Acid
+2025-07-03 17:04:29,757 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 17:04:29,765 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.349344
+2025-07-03 17:04:29,765 INFO: Exported spectra & peaks for 20250702_CyI_S3.1_60min_direct_AMNO.mzML
+2025-07-03 17:04:29,765 INFO: Saved KMD plot: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_kmd.png
+2025-07-03 17:04:30,212 INFO: === Processing sample 20250702_CyI_S3.2_60min_direct_AMNO.mzML ===
+2025-07-03 17:04:30,212 INFO: Indexed sample: 20250702_CyI_S3.2_60min_direct_AMNO.mzML.gz
+2025-07-03 17:04:30,212 INFO: Sample charger baseline = 0.0
+2025-07-03 17:04:30,212 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 17:04:30,212 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 17:04:30,212 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-03 17:04:30,212 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 17:04:30,212 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 17:04:30,212 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-03 17:04:30,212 INFO: Subtracted blank for Iodic Acid
+2025-07-03 17:04:30,212 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 17:04:30,212 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-03 17:04:30,212 INFO: Subtracted blank for Malonic Acid
+2025-07-03 17:04:30,212 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 17:04:30,212 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-03 17:04:30,212 INFO: Subtracted blank for Nitrophenol
+2025-07-03 17:04:30,212 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 17:04:30,212 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-03 17:04:30,212 INFO: Subtracted blank for Acetic Acid
+2025-07-03 17:04:30,212 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 17:04:30,212 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-03 17:04:30,212 INFO: Exported spectra & peaks for 20250702_CyI_S3.2_60min_direct_AMNO.mzML
+2025-07-03 17:04:30,212 INFO: Saved KMD plot: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_kmd.png
+2025-07-03 17:04:31,093 INFO: === Processing sample 20250702_CyI_S5.1_180min_direct_AMNO.mzML ===
+2025-07-03 17:04:31,093 INFO: Indexed sample: 20250702_CyI_S5.1_180min_direct_AMNO.mzML.gz
+2025-07-03 17:04:31,093 INFO: Sample charger baseline = 0.0
+2025-07-03 17:04:31,093 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 17:04:31,095 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 17:04:31,096 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-03 17:04:31,096 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 17:04:31,096 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 17:04:31,096 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-03 17:04:31,096 INFO: Subtracted blank for Iodic Acid
+2025-07-03 17:04:31,096 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 17:04:31,096 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-03 17:04:31,096 INFO: Subtracted blank for Malonic Acid
+2025-07-03 17:04:31,096 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 17:04:31,096 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-03 17:04:31,096 INFO: Subtracted blank for Nitrophenol
+2025-07-03 17:04:31,096 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 17:04:31,096 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-03 17:04:31,096 INFO: Subtracted blank for Acetic Acid
+2025-07-03 17:04:31,096 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 17:04:31,096 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-03 17:04:31,096 INFO: Exported spectra & peaks for 20250702_CyI_S5.1_180min_direct_AMNO.mzML
+2025-07-03 17:04:31,096 INFO: Saved KMD plot: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_kmd.png
+2025-07-03 17:04:32,509 INFO: === Processing sample 20250702_CyI_S5.2_180min_direct_AMNO.mzML ===
+2025-07-03 17:04:32,509 INFO: Indexed sample: 20250702_CyI_S5.2_180min_direct_AMNO.mzML.gz
+2025-07-03 17:04:32,517 INFO: Sample charger baseline = 0.0
+2025-07-03 17:04:32,517 INFO: Subtracted blank for Sulfuric Acid
+2025-07-03 17:04:32,517 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-03 17:04:32,517 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-03 17:04:32,517 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-03 17:04:32,517 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-03 17:04:32,517 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-03 17:04:32,517 INFO: Subtracted blank for Iodic Acid
+2025-07-03 17:04:32,517 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-03 17:04:32,517 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-03 17:04:32,517 INFO: Subtracted blank for Malonic Acid
+2025-07-03 17:04:32,517 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-03 17:04:32,517 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-03 17:04:32,517 INFO: Subtracted blank for Nitrophenol
+2025-07-03 17:04:32,517 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-03 17:04:32,517 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-03 17:04:32,517 INFO: Subtracted blank for Acetic Acid
+2025-07-03 17:04:32,517 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-03 17:04:32,517 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-03 17:04:32,517 INFO: Exported spectra & peaks for 20250702_CyI_S5.2_180min_direct_AMNO.mzML
+2025-07-03 17:04:32,517 INFO: Saved KMD plot: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_kmd.png
+2025-07-03 17:04:33,183 INFO: === Pipeline complete ===
+2025-07-06 15:54:50,202 INFO: === Starting parallel processing ===
+2025-07-06 15:55:21,325 INFO: === Processing sample 20250702_CyI_S1.1_15min_direct_AMNO.mzML ===
+2025-07-06 15:55:21,338 INFO: Indexed sample: 20250702_CyI_S1.1_15min_direct_AMNO.mzML.gz
+2025-07-06 15:55:21,338 INFO: Sample charger baseline = 2175147.5
+2025-07-06 15:55:21,339 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:55:21,339 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:55:21,339 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000718
+2025-07-06 15:55:21,339 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:55:21,340 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:55:21,341 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000031
+2025-07-06 15:55:21,341 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:55:21,341 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:55:21,341 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000000
+2025-07-06 15:55:21,341 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:55:21,342 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:55:21,342 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.001248
+2025-07-06 15:55:21,342 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:55:21,342 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:55:21,342 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000147
+2025-07-06 15:55:21,342 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:55:21,342 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:55:21,342 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: -0.060173
+2025-07-06 15:55:21,342 INFO: Exported spectra & peaks for 20250702_CyI_S1.1_15min_direct_AMNO.mzML
+2025-07-06 15:55:21,342 INFO: Saved KMD plot: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:55:24,335 INFO: === Processing sample 20250702_CyI_S1.2_15min_direct_AMNO.mzML ===
+2025-07-06 15:55:24,337 INFO: Indexed sample: 20250702_CyI_S1.2_15min_direct_AMNO.mzML.gz
+2025-07-06 15:55:24,337 INFO: Sample charger baseline = 6560885.4
+2025-07-06 15:55:24,337 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:55:24,337 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:55:24,337 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000645
+2025-07-06 15:55:24,337 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:55:24,339 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:55:24,339 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000000
+2025-07-06 15:55:24,339 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:55:24,339 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:55:24,339 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000000
+2025-07-06 15:55:24,339 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:55:24,339 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:55:24,339 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000090
+2025-07-06 15:55:24,339 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:55:24,339 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:55:24,339 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: -0.000466
+2025-07-06 15:55:24,339 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:55:24,340 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:55:24,340 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.017504
+2025-07-06 15:55:24,340 INFO: Exported spectra & peaks for 20250702_CyI_S1.2_15min_direct_AMNO.mzML
+2025-07-06 15:55:24,340 INFO: Saved KMD plot: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:55:24,340 INFO: === Processing sample 20250702_CyI_S2.1_30min_direct_AMNO.mzML ===
+2025-07-06 15:55:24,340 INFO: Indexed sample: 20250702_CyI_S2.1_30min_direct_AMNO.mzML.gz
+2025-07-06 15:55:24,340 INFO: Sample charger baseline = 8070242.0
+2025-07-06 15:55:24,340 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:55:24,342 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:55:24,342 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.001045
+2025-07-06 15:55:24,342 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:55:24,343 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:55:24,344 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.000005
+2025-07-06 15:55:24,344 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:55:24,344 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:55:24,345 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.000000
+2025-07-06 15:55:24,345 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:55:24,345 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:55:24,345 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: -0.000022
+2025-07-06 15:55:24,346 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:55:24,346 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:55:24,346 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: -0.000474
+2025-07-06 15:55:24,346 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:55:24,346 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:55:24,346 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.004010
+2025-07-06 15:55:24,346 INFO: Exported spectra & peaks for 20250702_CyI_S2.1_30min_direct_AMNO.mzML
+2025-07-06 15:55:24,346 INFO: Saved KMD plot: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:55:25,545 INFO: === Processing sample 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML ===
+2025-07-06 15:55:25,545 INFO: Indexed sample: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML.gz
+2025-07-06 15:55:25,546 INFO: Sample charger baseline = 2353738.1
+2025-07-06 15:55:25,546 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:55:25,546 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Sulfuric_Acid.csv
+2025-07-06 15:55:25,546 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.001225
+2025-07-06 15:55:25,546 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:55:25,546 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:55:25,546 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.000089
+2025-07-06 15:55:25,546 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:55:25,546 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Iodic_Acid.csv
+2025-07-06 15:55:25,546 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.000000
+2025-07-06 15:55:25,546 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:55:25,546 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Malonic_Acid.csv
+2025-07-06 15:55:25,546 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: -0.000014
+2025-07-06 15:55:25,546 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:55:25,546 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Nitrophenol.csv
+2025-07-06 15:55:25,546 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: -0.000366
+2025-07-06 15:55:25,546 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:55:25,546 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Acetic_Acid.csv
+2025-07-06 15:55:25,546 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.003058
+2025-07-06 15:55:25,547 INFO: Exported spectra & peaks for 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML
+2025-07-06 15:55:25,547 INFO: Saved KMD plot: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_kmd.png
+2025-07-06 15:55:26,783 INFO: === Processing sample 20250702_CyI_S3.2_60min_direct_AMNO.mzML ===
+2025-07-06 15:55:26,783 INFO: Indexed sample: 20250702_CyI_S3.2_60min_direct_AMNO.mzML.gz
+2025-07-06 15:55:26,783 INFO: Sample charger baseline = 0.0
+2025-07-06 15:55:26,783 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:55:26,783 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:55:26,783 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-06 15:55:26,783 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:55:26,783 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:55:26,783 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-06 15:55:26,783 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:55:26,783 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:55:26,783 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-06 15:55:26,783 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:55:26,783 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:55:26,783 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-06 15:55:26,783 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:55:26,783 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:55:26,783 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-06 15:55:26,783 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:55:26,783 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:55:26,783 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-06 15:55:26,783 INFO: Exported spectra & peaks for 20250702_CyI_S3.2_60min_direct_AMNO.mzML
+2025-07-06 15:55:26,783 INFO: Saved KMD plot: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:55:26,916 INFO: === Processing sample 20250702_CyI_S3.1_60min_direct_AMNO.mzML ===
+2025-07-06 15:55:26,920 INFO: Indexed sample: 20250702_CyI_S3.1_60min_direct_AMNO.mzML.gz
+2025-07-06 15:55:26,920 INFO: Sample charger baseline = 46942.3
+2025-07-06 15:55:26,920 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:55:26,920 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:55:26,920 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.072205
+2025-07-06 15:55:26,920 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:55:26,920 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:55:26,920 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.329629
+2025-07-06 15:55:26,920 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:55:26,920 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:55:26,920 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.000000
+2025-07-06 15:55:26,922 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:55:26,922 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:55:26,922 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.043992
+2025-07-06 15:55:26,922 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:55:26,922 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:55:26,922 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.008628
+2025-07-06 15:55:26,922 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:55:26,922 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:55:26,922 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.349344
+2025-07-06 15:55:26,922 INFO: Exported spectra & peaks for 20250702_CyI_S3.1_60min_direct_AMNO.mzML
+2025-07-06 15:55:26,922 INFO: Saved KMD plot: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:55:27,181 INFO: === Processing sample 20250702_CyI_S4.1_120min_direct_AMNO.mzML ===
+2025-07-06 15:55:27,181 INFO: Indexed sample: 20250702_CyI_S4.1_120min_direct_AMNO.mzML.gz
+2025-07-06 15:55:27,181 INFO: Sample charger baseline = 7375921.2
+2025-07-06 15:55:27,181 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:55:27,181 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:55:27,181 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.000387
+2025-07-06 15:55:27,181 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:55:27,181 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:55:27,181 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.003787
+2025-07-06 15:55:27,181 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:55:27,181 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:55:27,181 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.000000
+2025-07-06 15:55:27,181 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:55:27,181 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:55:27,181 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: -0.000030
+2025-07-06 15:55:27,181 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:55:27,181 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:55:27,181 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: -0.000486
+2025-07-06 15:55:27,181 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:55:27,181 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:55:27,181 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.003344
+2025-07-06 15:55:27,181 INFO: Exported spectra & peaks for 20250702_CyI_S4.1_120min_direct_AMNO.mzML
+2025-07-06 15:55:27,181 INFO: Saved KMD plot: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:55:28,918 INFO: === Processing sample 20250702_CyI_S4.2_120min_direct_AMNO.mzML ===
+2025-07-06 15:55:28,918 INFO: Indexed sample: 20250702_CyI_S4.2_120min_direct_AMNO.mzML.gz
+2025-07-06 15:55:28,918 INFO: Sample charger baseline = 0.0
+2025-07-06 15:55:28,918 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:55:28,918 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:55:28,918 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-06 15:55:28,918 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:55:28,918 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:55:28,918 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-06 15:55:28,918 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:55:28,918 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:55:28,918 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-06 15:55:28,918 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:55:28,918 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:55:28,918 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-06 15:55:28,918 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:55:28,918 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:55:28,918 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-06 15:55:28,918 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:55:28,918 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:55:28,918 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-06 15:55:28,918 INFO: Exported spectra & peaks for 20250702_CyI_S4.2_120min_direct_AMNO.mzML
+2025-07-06 15:55:28,918 INFO: Saved KMD plot: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:55:29,738 INFO: === Processing sample 20250702_CyI_S5.1_180min_direct_AMNO.mzML ===
+2025-07-06 15:55:29,738 INFO: Indexed sample: 20250702_CyI_S5.1_180min_direct_AMNO.mzML.gz
+2025-07-06 15:55:29,738 INFO: Sample charger baseline = 0.0
+2025-07-06 15:55:29,738 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:55:29,738 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:55:29,738 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-06 15:55:29,738 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:55:29,738 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:55:29,738 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-06 15:55:29,738 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:55:29,738 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:55:29,738 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-06 15:55:29,738 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:55:29,738 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:55:29,738 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-06 15:55:29,738 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:55:29,738 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:55:29,738 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-06 15:55:29,738 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:55:29,738 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:55:29,738 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-06 15:55:29,738 INFO: Exported spectra & peaks for 20250702_CyI_S5.1_180min_direct_AMNO.mzML
+2025-07-06 15:55:29,738 INFO: Saved KMD plot: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:55:31,280 INFO: === Processing sample 20250702_CyI_S5.2_180min_direct_AMNO.mzML ===
+2025-07-06 15:55:31,280 INFO: Indexed sample: 20250702_CyI_S5.2_180min_direct_AMNO.mzML.gz
+2025-07-06 15:55:31,280 INFO: Sample charger baseline = 0.0
+2025-07-06 15:55:31,280 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:55:31,280 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:55:31,280 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-06 15:55:31,280 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:55:31,280 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:55:31,280 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-06 15:55:31,280 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:55:31,280 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:55:31,280 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-06 15:55:31,280 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:55:31,280 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:55:31,280 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-06 15:55:31,280 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:55:31,280 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:55:31,280 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-06 15:55:31,280 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:55:31,280 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:55:31,280 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-06 15:55:31,280 INFO: Exported spectra & peaks for 20250702_CyI_S5.2_180min_direct_AMNO.mzML
+2025-07-06 15:55:31,280 INFO: Saved KMD plot: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:55:31,884 INFO: === Pipeline complete ===
+2025-07-06 15:57:43,476 INFO: === Starting parallel processing ===
+2025-07-06 15:58:08,482 INFO: === Processing sample 20250702_CyI_S1.1_15min_direct_AMNO.mzML ===
+2025-07-06 15:58:11,476 INFO: Indexed sample: 20250702_CyI_S1.1_15min_direct_AMNO.mzML.gz
+2025-07-06 15:58:11,481 INFO: Sample charger baseline = 2175147.5
+2025-07-06 15:58:11,481 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:58:11,481 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:58:11,481 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000671
+2025-07-06 15:58:11,481 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:58:11,481 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:58:11,481 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000031
+2025-07-06 15:58:11,481 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:58:11,481 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:58:11,481 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.000000
+2025-07-06 15:58:11,481 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:58:11,487 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:58:11,487 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.001183
+2025-07-06 15:58:11,487 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:58:11,487 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:58:11,487 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: -0.001212
+2025-07-06 15:58:11,487 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:58:11,487 INFO: Wrote thermogram CSV: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:58:11,487 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S1.1_15min_direct_AMNO.mzML: 0.038526
+2025-07-06 15:58:11,490 INFO: Exported spectra & peaks for 20250702_CyI_S1.1_15min_direct_AMNO.mzML
+2025-07-06 15:58:11,490 INFO: Saved KMD plot: 20250702_CyI_S1.1_15min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:58:11,490 INFO: === Processing sample 20250702_CyI_S1.2_15min_direct_AMNO.mzML ===
+2025-07-06 15:58:11,490 INFO: Indexed sample: 20250702_CyI_S1.2_15min_direct_AMNO.mzML.gz
+2025-07-06 15:58:11,490 INFO: Sample charger baseline = 6560885.4
+2025-07-06 15:58:11,490 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:58:11,490 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:58:11,490 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000645
+2025-07-06 15:58:11,490 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:58:11,490 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:58:11,490 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000000
+2025-07-06 15:58:11,490 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:58:11,490 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:58:11,490 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000000
+2025-07-06 15:58:11,490 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:58:11,490 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:58:11,490 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.000090
+2025-07-06 15:58:11,490 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:58:11,490 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:58:11,490 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: -0.000466
+2025-07-06 15:58:11,490 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:58:11,490 INFO: Wrote thermogram CSV: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:58:11,490 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S1.2_15min_direct_AMNO.mzML: 0.017504
+2025-07-06 15:58:11,490 INFO: Exported spectra & peaks for 20250702_CyI_S1.2_15min_direct_AMNO.mzML
+2025-07-06 15:58:11,490 INFO: Saved KMD plot: 20250702_CyI_S1.2_15min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:58:14,177 INFO: === Processing sample 20250702_CyI_S2.1_30min_direct_AMNO.mzML ===
+2025-07-06 15:58:14,177 INFO: Indexed sample: 20250702_CyI_S2.1_30min_direct_AMNO.mzML.gz
+2025-07-06 15:58:14,177 INFO: Sample charger baseline = 8070242.0
+2025-07-06 15:58:14,177 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:58:14,177 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:58:14,177 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.001045
+2025-07-06 15:58:14,177 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:58:14,177 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:58:14,177 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.000005
+2025-07-06 15:58:14,177 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:58:14,177 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:58:14,177 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.000000
+2025-07-06 15:58:14,177 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:58:14,177 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:58:14,177 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: -0.000022
+2025-07-06 15:58:14,177 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:58:14,177 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:58:14,177 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: -0.000474
+2025-07-06 15:58:14,177 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:58:14,177 INFO: Wrote thermogram CSV: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:58:14,177 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S2.1_30min_direct_AMNO.mzML: 0.004010
+2025-07-06 15:58:14,177 INFO: Exported spectra & peaks for 20250702_CyI_S2.1_30min_direct_AMNO.mzML
+2025-07-06 15:58:14,177 INFO: Saved KMD plot: 20250702_CyI_S2.1_30min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:58:14,207 INFO: === Processing sample 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML ===
+2025-07-06 15:58:14,207 INFO: Indexed sample: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML.gz
+2025-07-06 15:58:14,207 INFO: Sample charger baseline = 2353738.1
+2025-07-06 15:58:14,207 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:58:14,207 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Sulfuric_Acid.csv
+2025-07-06 15:58:14,209 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.001225
+2025-07-06 15:58:14,209 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:58:14,209 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:58:14,209 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.000089
+2025-07-06 15:58:14,209 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:58:14,209 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Iodic_Acid.csv
+2025-07-06 15:58:14,209 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.000000
+2025-07-06 15:58:14,209 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:58:14,209 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Malonic_Acid.csv
+2025-07-06 15:58:14,209 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: -0.000014
+2025-07-06 15:58:14,209 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:58:14,209 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Nitrophenol.csv
+2025-07-06 15:58:14,209 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: -0.000366
+2025-07-06 15:58:14,209 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:58:14,209 INFO: Wrote thermogram CSV: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_Acetic_Acid.csv
+2025-07-06 15:58:14,209 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML: 0.003058
+2025-07-06 15:58:14,209 INFO: Exported spectra & peaks for 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML
+2025-07-06 15:58:14,209 INFO: Saved KMD plot: 20250702_CyI_S2.2_30min_direct_AMNO_broken.mzML_kmd.png
+2025-07-06 15:58:16,420 INFO: === Processing sample 20250702_CyI_S3.1_60min_direct_AMNO.mzML ===
+2025-07-06 15:58:16,420 INFO: Indexed sample: 20250702_CyI_S3.1_60min_direct_AMNO.mzML.gz
+2025-07-06 15:58:16,420 INFO: Sample charger baseline = 46942.3
+2025-07-06 15:58:16,420 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:58:16,420 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:58:16,420 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.072205
+2025-07-06 15:58:16,420 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:58:16,423 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:58:16,423 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.329629
+2025-07-06 15:58:16,424 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:58:16,424 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:58:16,424 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.000000
+2025-07-06 15:58:16,424 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:58:16,424 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:58:16,424 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.043992
+2025-07-06 15:58:16,424 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:58:16,424 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:58:16,424 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.008628
+2025-07-06 15:58:16,424 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:58:16,424 INFO: Wrote thermogram CSV: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:58:16,424 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S3.1_60min_direct_AMNO.mzML: 0.349344
+2025-07-06 15:58:16,424 INFO: Exported spectra & peaks for 20250702_CyI_S3.1_60min_direct_AMNO.mzML
+2025-07-06 15:58:16,424 INFO: Saved KMD plot: 20250702_CyI_S3.1_60min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:58:16,662 INFO: === Processing sample 20250702_CyI_S4.1_120min_direct_AMNO.mzML ===
+2025-07-06 15:58:16,662 INFO: Indexed sample: 20250702_CyI_S4.1_120min_direct_AMNO.mzML.gz
+2025-07-06 15:58:16,662 INFO: Sample charger baseline = 7375921.2
+2025-07-06 15:58:16,662 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:58:16,662 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:58:16,662 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.000387
+2025-07-06 15:58:16,662 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:58:16,662 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:58:16,662 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.003787
+2025-07-06 15:58:16,662 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:58:16,662 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:58:16,662 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.000000
+2025-07-06 15:58:16,662 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:58:16,662 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:58:16,662 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: -0.000030
+2025-07-06 15:58:16,662 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:58:16,662 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:58:16,662 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: -0.000486
+2025-07-06 15:58:16,662 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:58:16,662 INFO: Wrote thermogram CSV: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:58:16,662 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S4.1_120min_direct_AMNO.mzML: 0.003344
+2025-07-06 15:58:16,662 INFO: Exported spectra & peaks for 20250702_CyI_S4.1_120min_direct_AMNO.mzML
+2025-07-06 15:58:16,662 INFO: Saved KMD plot: 20250702_CyI_S4.1_120min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:58:18,807 INFO: === Processing sample 20250702_CyI_S4.2_120min_direct_AMNO.mzML ===
+2025-07-06 15:58:18,807 INFO: Indexed sample: 20250702_CyI_S4.2_120min_direct_AMNO.mzML.gz
+2025-07-06 15:58:18,807 INFO: Sample charger baseline = 0.0
+2025-07-06 15:58:18,807 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:58:18,807 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:58:18,807 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-06 15:58:18,807 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:58:18,807 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:58:18,807 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-06 15:58:18,807 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:58:18,807 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:58:18,807 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-06 15:58:18,807 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:58:18,807 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:58:18,807 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-06 15:58:18,807 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:58:18,807 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:58:18,807 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-06 15:58:18,807 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:58:18,807 INFO: Wrote thermogram CSV: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:58:18,807 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S4.2_120min_direct_AMNO.mzML: nan
+2025-07-06 15:58:18,807 INFO: Exported spectra & peaks for 20250702_CyI_S4.2_120min_direct_AMNO.mzML
+2025-07-06 15:58:18,807 INFO: Saved KMD plot: 20250702_CyI_S4.2_120min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:58:19,287 INFO: === Processing sample 20250702_CyI_S3.2_60min_direct_AMNO.mzML ===
+2025-07-06 15:58:19,287 INFO: Indexed sample: 20250702_CyI_S3.2_60min_direct_AMNO.mzML.gz
+2025-07-06 15:58:19,287 INFO: Sample charger baseline = 0.0
+2025-07-06 15:58:19,287 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:58:19,287 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:58:19,287 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-06 15:58:19,287 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:58:19,287 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:58:19,287 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-06 15:58:19,287 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:58:19,287 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:58:19,287 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-06 15:58:19,287 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:58:19,287 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:58:19,287 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-06 15:58:19,287 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:58:19,287 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:58:19,287 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-06 15:58:19,287 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:58:19,287 INFO: Wrote thermogram CSV: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:58:19,287 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S3.2_60min_direct_AMNO.mzML: nan
+2025-07-06 15:58:19,287 INFO: Exported spectra & peaks for 20250702_CyI_S3.2_60min_direct_AMNO.mzML
+2025-07-06 15:58:19,287 INFO: Saved KMD plot: 20250702_CyI_S3.2_60min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:58:20,804 INFO: === Processing sample 20250702_CyI_S5.1_180min_direct_AMNO.mzML ===
+2025-07-06 15:58:20,804 INFO: Indexed sample: 20250702_CyI_S5.1_180min_direct_AMNO.mzML.gz
+2025-07-06 15:58:20,804 INFO: Sample charger baseline = 0.0
+2025-07-06 15:58:20,804 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:58:20,804 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:58:20,804 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-06 15:58:20,804 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:58:20,804 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:58:20,804 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-06 15:58:20,804 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:58:20,804 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:58:20,804 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-06 15:58:20,804 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:58:20,804 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:58:20,804 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-06 15:58:20,804 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:58:20,804 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:58:20,804 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-06 15:58:20,810 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:58:20,810 INFO: Wrote thermogram CSV: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:58:20,810 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S5.1_180min_direct_AMNO.mzML: nan
+2025-07-06 15:58:20,810 INFO: Exported spectra & peaks for 20250702_CyI_S5.1_180min_direct_AMNO.mzML
+2025-07-06 15:58:20,810 INFO: Saved KMD plot: 20250702_CyI_S5.1_180min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:58:22,812 INFO: === Processing sample 20250702_CyI_S5.2_180min_direct_AMNO.mzML ===
+2025-07-06 15:58:22,812 INFO: Indexed sample: 20250702_CyI_S5.2_180min_direct_AMNO.mzML.gz
+2025-07-06 15:58:22,813 INFO: Sample charger baseline = 0.0
+2025-07-06 15:58:22,813 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 15:58:22,813 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 15:58:22,813 INFO: Integrated signal for Sulfuric Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-06 15:58:22,813 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 15:58:22,813 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 15:58:22,813 INFO: Integrated signal for Methanesulfonic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-06 15:58:22,813 INFO: Subtracted blank for Iodic Acid
+2025-07-06 15:58:22,813 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 15:58:22,813 INFO: Integrated signal for Iodic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-06 15:58:22,813 INFO: Subtracted blank for Malonic Acid
+2025-07-06 15:58:22,813 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 15:58:22,813 INFO: Integrated signal for Malonic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-06 15:58:22,813 INFO: Subtracted blank for Nitrophenol
+2025-07-06 15:58:22,813 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 15:58:22,813 INFO: Integrated signal for Nitrophenol in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-06 15:58:22,813 INFO: Subtracted blank for Acetic Acid
+2025-07-06 15:58:22,813 INFO: Wrote thermogram CSV: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 15:58:22,813 INFO: Integrated signal for Acetic Acid in 20250702_CyI_S5.2_180min_direct_AMNO.mzML: nan
+2025-07-06 15:58:22,813 INFO: Exported spectra & peaks for 20250702_CyI_S5.2_180min_direct_AMNO.mzML
+2025-07-06 15:58:22,813 INFO: Saved KMD plot: 20250702_CyI_S5.2_180min_direct_AMNO.mzML_kmd.png
+2025-07-06 15:58:23,572 INFO: === Pipeline complete ===
+2025-07-06 16:03:50,788 INFO: 
+=== Starting parallel processing ===
+
+2025-07-06 16:04:01,626 INFO: === Processing sample 20250703_CyI_S6.1_360min_direct_AMNO.mzML ===
+2025-07-06 16:04:01,635 INFO: Indexed sample: 20250703_CyI_S6.1_360min_direct_AMNO.mzML.gz
+2025-07-06 16:04:01,640 INFO: Sample charger baseline = 6501729.4
+2025-07-06 16:04:01,640 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 16:04:01,640 INFO: Wrote thermogram CSV: 20250703_CyI_S6.1_360min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 16:04:01,640 INFO: Integrated signal for Sulfuric Acid in 20250703_CyI_S6.1_360min_direct_AMNO.mzML: 0.000106
+2025-07-06 16:04:01,640 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 16:04:01,640 INFO: Wrote thermogram CSV: 20250703_CyI_S6.1_360min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 16:04:01,640 INFO: Integrated signal for Methanesulfonic Acid in 20250703_CyI_S6.1_360min_direct_AMNO.mzML: 0.000353
+2025-07-06 16:04:01,640 INFO: Subtracted blank for Iodic Acid
+2025-07-06 16:04:01,640 INFO: Wrote thermogram CSV: 20250703_CyI_S6.1_360min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 16:04:01,640 INFO: Integrated signal for Iodic Acid in 20250703_CyI_S6.1_360min_direct_AMNO.mzML: 0.000000
+2025-07-06 16:04:01,640 INFO: Subtracted blank for Malonic Acid
+2025-07-06 16:04:01,640 INFO: Wrote thermogram CSV: 20250703_CyI_S6.1_360min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 16:04:01,640 INFO: Integrated signal for Malonic Acid in 20250703_CyI_S6.1_360min_direct_AMNO.mzML: 0.020667
+2025-07-06 16:04:01,640 INFO: Subtracted blank for Nitrophenol
+2025-07-06 16:04:01,640 INFO: Wrote thermogram CSV: 20250703_CyI_S6.1_360min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 16:04:01,640 INFO: Integrated signal for Nitrophenol in 20250703_CyI_S6.1_360min_direct_AMNO.mzML: 0.002794
+2025-07-06 16:04:01,640 INFO: Subtracted blank for Acetic Acid
+2025-07-06 16:04:01,640 INFO: Wrote thermogram CSV: 20250703_CyI_S6.1_360min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 16:04:01,640 INFO: Integrated signal for Acetic Acid in 20250703_CyI_S6.1_360min_direct_AMNO.mzML: 0.000180
+2025-07-06 16:04:01,640 INFO: Exported spectra & peaks for 20250703_CyI_S6.1_360min_direct_AMNO.mzML
+2025-07-06 16:04:03,037 INFO: === Processing sample 20250703_CyI_S6.2_360min_direct_AMNO.mzML ===
+2025-07-06 16:04:03,040 INFO: Indexed sample: 20250703_CyI_S6.2_360min_direct_AMNO.mzML.gz
+2025-07-06 16:04:03,040 INFO: Sample charger baseline = 6190298.9
+2025-07-06 16:04:03,040 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 16:04:03,041 INFO: Wrote thermogram CSV: 20250703_CyI_S6.2_360min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-06 16:04:03,041 INFO: Integrated signal for Sulfuric Acid in 20250703_CyI_S6.2_360min_direct_AMNO.mzML: 0.000140
+2025-07-06 16:04:03,041 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 16:04:03,041 INFO: Wrote thermogram CSV: 20250703_CyI_S6.2_360min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-06 16:04:03,041 INFO: Integrated signal for Methanesulfonic Acid in 20250703_CyI_S6.2_360min_direct_AMNO.mzML: 0.000631
+2025-07-06 16:04:03,041 INFO: Subtracted blank for Iodic Acid
+2025-07-06 16:04:03,041 INFO: Wrote thermogram CSV: 20250703_CyI_S6.2_360min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-06 16:04:03,041 INFO: Integrated signal for Iodic Acid in 20250703_CyI_S6.2_360min_direct_AMNO.mzML: 0.000000
+2025-07-06 16:04:03,041 INFO: Subtracted blank for Malonic Acid
+2025-07-06 16:04:03,041 INFO: Wrote thermogram CSV: 20250703_CyI_S6.2_360min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-06 16:04:03,041 INFO: Integrated signal for Malonic Acid in 20250703_CyI_S6.2_360min_direct_AMNO.mzML: 0.020321
+2025-07-06 16:04:03,041 INFO: Subtracted blank for Nitrophenol
+2025-07-06 16:04:03,041 INFO: Wrote thermogram CSV: 20250703_CyI_S6.2_360min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-06 16:04:03,042 INFO: Integrated signal for Nitrophenol in 20250703_CyI_S6.2_360min_direct_AMNO.mzML: 0.001454
+2025-07-06 16:04:03,042 INFO: Subtracted blank for Acetic Acid
+2025-07-06 16:04:03,042 INFO: Wrote thermogram CSV: 20250703_CyI_S6.2_360min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-06 16:04:03,042 INFO: Integrated signal for Acetic Acid in 20250703_CyI_S6.2_360min_direct_AMNO.mzML: -0.002155
+2025-07-06 16:04:03,043 INFO: Exported spectra & peaks for 20250703_CyI_S6.2_360min_direct_AMNO.mzML
+2025-07-06 16:04:03,378 INFO: 
+=== Pipeline complete ===
+
+2025-07-06 16:18:28,221 INFO: 
+=== Starting parallel processing ===
+
+2025-07-06 16:18:31,975 ERROR: Error in sample task: list index out of range
+2025-07-06 16:18:31,991 ERROR: Error in sample task: list index out of range
+2025-07-06 16:18:32,038 ERROR: Error in sample task: list index out of range
+2025-07-06 16:18:32,070 ERROR: Error in sample task: list index out of range
+2025-07-06 16:18:32,244 ERROR: Error in sample task: list index out of range
+2025-07-06 16:18:32,291 ERROR: Error in sample task: list index out of range
+2025-07-06 16:18:32,338 ERROR: Error in sample task: list index out of range
+2025-07-06 16:18:32,417 ERROR: Error in sample task: list index out of range
+2025-07-06 16:18:32,904 INFO: 
+=== Pipeline complete ===
+
+2025-07-06 16:19:59,412 INFO: 
+=== Starting parallel processing ===
+
+2025-07-06 16:20:02,873 ERROR: Error in sample task: list index out of range
+2025-07-06 16:20:02,934 ERROR: Error in sample task: list index out of range
+2025-07-06 16:20:02,966 ERROR: Error in sample task: list index out of range
+2025-07-06 16:20:03,092 ERROR: Error in sample task: list index out of range
+2025-07-06 16:20:03,123 ERROR: Error in sample task: list index out of range
+2025-07-06 16:20:03,187 ERROR: Error in sample task: list index out of range
+2025-07-06 16:20:03,203 ERROR: Error in sample task: list index out of range
+2025-07-06 16:20:03,579 INFO: 
+=== Pipeline complete ===
+
+2025-07-06 16:28:01,348 INFO: 
+=== Starting parallel processing ===
+
+2025-07-06 16:28:04,618 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:04,640 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:04,655 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:04,922 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:04,938 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:04,985 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:05,001 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:05,016 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:05,283 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:05,283 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:05,283 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:05,283 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:05,299 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:05,330 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:05,553 ERROR: Error in sample task: list index out of range
+2025-07-06 16:28:05,945 INFO: 
+=== Pipeline complete ===
+
+2025-07-06 17:16:17,458 INFO: 
+=== Starting parallel processing ===
+
+2025-07-06 17:16:22,949 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:23,298 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:23,304 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:23,442 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:23,466 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:23,733 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:23,774 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:24,204 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:24,358 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:24,407 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:24,407 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:24,754 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:24,948 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:25,085 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:25,403 ERROR: Error in sample task: list index out of range
+2025-07-06 17:16:25,954 INFO: 
+=== Pipeline complete ===
+
+2025-07-06 17:34:12,796 INFO: 
+=== Starting parallel processing ===
+
+2025-07-06 17:34:19,675 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:19,954 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:20,169 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:20,502 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:20,793 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:20,817 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:21,155 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:21,193 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:22,017 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:22,081 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:22,235 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:22,372 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:22,462 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:22,470 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:22,617 ERROR: Error in sample task: list index out of range
+2025-07-06 17:34:23,206 INFO: 
+=== Pipeline complete ===
+
+2025-07-06 18:00:49,465 INFO: 
+=== Starting parallel processing ===
+
+2025-07-06 18:00:55,230 ERROR: Error in sample task: list index out of range
+2025-07-06 18:00:56,161 ERROR: Error in sample task: list index out of range
+2025-07-06 18:00:56,460 ERROR: Error in sample task: list index out of range
+2025-07-06 18:00:57,075 ERROR: Error in sample task: list index out of range
+2025-07-06 18:00:57,617 ERROR: Error in sample task: list index out of range
+2025-07-06 18:00:57,958 ERROR: Error in sample task: list index out of range
+2025-07-06 18:00:57,966 ERROR: Error in sample task: list index out of range
+2025-07-06 18:00:58,437 ERROR: Error in sample task: list index out of range
+2025-07-06 18:00:58,437 ERROR: Error in sample task: list index out of range
+2025-07-06 18:00:58,722 ERROR: Error in sample task: list index out of range
+2025-07-06 18:00:59,338 ERROR: Error in sample task: list index out of range
+2025-07-06 18:00:59,371 ERROR: Error in sample task: list index out of range
+2025-07-06 18:00:59,647 ERROR: Error in sample task: list index out of range
+2025-07-06 18:01:00,157 ERROR: Error in sample task: list index out of range
+2025-07-06 18:01:00,335 ERROR: Error in sample task: list index out of range
+2025-07-06 18:01:00,449 ERROR: Error in sample task: list index out of range
+2025-07-06 18:01:00,692 ERROR: Error in sample task: list index out of range
+2025-07-06 18:01:00,814 ERROR: Error in sample task: list index out of range
+2025-07-06 18:01:01,268 INFO: 
+=== Pipeline complete ===
+
+2025-07-06 18:39:17,186 INFO: 
+=== Starting parallel processing ===
+
+2025-07-06 18:39:22,995 INFO: === Processing sample 20250610_CyI_TCM_24h_15d_NO3-.mzML ===
+2025-07-06 18:39:22,995 INFO: Indexed sample: 20250610_CyI_TCM_24h_15d_NO3-.mzML.gz
+2025-07-06 18:39:22,996 INFO: Sample charger baseline = 0.0
+2025-07-06 18:39:22,996 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 18:39:22,996 INFO: Wrote thermogram CSV: 20250610_CyI_TCM_24h_15d_NO3-.mzML_Sulfuric_Acid.csv
+2025-07-06 18:39:22,996 INFO: Integrated signal for Sulfuric Acid in 20250610_CyI_TCM_24h_15d_NO3-.mzML: nan
+2025-07-06 18:39:22,996 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 18:39:22,997 INFO: Wrote thermogram CSV: 20250610_CyI_TCM_24h_15d_NO3-.mzML_Methanesulfonic_Acid.csv
+2025-07-06 18:39:22,997 INFO: Integrated signal for Methanesulfonic Acid in 20250610_CyI_TCM_24h_15d_NO3-.mzML: nan
+2025-07-06 18:39:22,997 INFO: Subtracted blank for Iodic Acid
+2025-07-06 18:39:22,997 INFO: Wrote thermogram CSV: 20250610_CyI_TCM_24h_15d_NO3-.mzML_Iodic_Acid.csv
+2025-07-06 18:39:22,997 INFO: Integrated signal for Iodic Acid in 20250610_CyI_TCM_24h_15d_NO3-.mzML: nan
+2025-07-06 18:39:22,998 INFO: Subtracted blank for Malonic Acid
+2025-07-06 18:39:22,998 INFO: Wrote thermogram CSV: 20250610_CyI_TCM_24h_15d_NO3-.mzML_Malonic_Acid.csv
+2025-07-06 18:39:22,998 INFO: Integrated signal for Malonic Acid in 20250610_CyI_TCM_24h_15d_NO3-.mzML: nan
+2025-07-06 18:39:22,998 INFO: Subtracted blank for Nitrophenol
+2025-07-06 18:39:22,998 INFO: Wrote thermogram CSV: 20250610_CyI_TCM_24h_15d_NO3-.mzML_Nitrophenol.csv
+2025-07-06 18:39:22,999 INFO: Integrated signal for Nitrophenol in 20250610_CyI_TCM_24h_15d_NO3-.mzML: nan
+2025-07-06 18:39:22,999 INFO: Subtracted blank for Acetic Acid
+2025-07-06 18:39:22,999 INFO: Wrote thermogram CSV: 20250610_CyI_TCM_24h_15d_NO3-.mzML_Acetic_Acid.csv
+2025-07-06 18:39:22,999 INFO: Integrated signal for Acetic Acid in 20250610_CyI_TCM_24h_15d_NO3-.mzML: nan
+2025-07-06 18:39:22,999 INFO: Exported spectra & peaks for 20250610_CyI_TCM_24h_15d_NO3-.mzML
+2025-07-06 18:39:23,968 INFO: === Processing sample 20250609_CyI_Quartz_24h_16d_NO3-.mzML ===
+2025-07-06 18:39:23,969 INFO: Indexed sample: 20250609_CyI_Quartz_24h_16d_NO3-.mzML.gz
+2025-07-06 18:39:23,969 INFO: Sample charger baseline = 0.0
+2025-07-06 18:39:23,969 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 18:39:23,969 INFO: Wrote thermogram CSV: 20250609_CyI_Quartz_24h_16d_NO3-.mzML_Sulfuric_Acid.csv
+2025-07-06 18:39:23,969 INFO: Integrated signal for Sulfuric Acid in 20250609_CyI_Quartz_24h_16d_NO3-.mzML: nan
+2025-07-06 18:39:23,969 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 18:39:23,969 INFO: Wrote thermogram CSV: 20250609_CyI_Quartz_24h_16d_NO3-.mzML_Methanesulfonic_Acid.csv
+2025-07-06 18:39:23,969 INFO: Integrated signal for Methanesulfonic Acid in 20250609_CyI_Quartz_24h_16d_NO3-.mzML: nan
+2025-07-06 18:39:23,969 INFO: Subtracted blank for Iodic Acid
+2025-07-06 18:39:23,969 INFO: Wrote thermogram CSV: 20250609_CyI_Quartz_24h_16d_NO3-.mzML_Iodic_Acid.csv
+2025-07-06 18:39:23,969 INFO: Integrated signal for Iodic Acid in 20250609_CyI_Quartz_24h_16d_NO3-.mzML: nan
+2025-07-06 18:39:23,969 INFO: Subtracted blank for Malonic Acid
+2025-07-06 18:39:23,969 INFO: Wrote thermogram CSV: 20250609_CyI_Quartz_24h_16d_NO3-.mzML_Malonic_Acid.csv
+2025-07-06 18:39:23,969 INFO: Integrated signal for Malonic Acid in 20250609_CyI_Quartz_24h_16d_NO3-.mzML: nan
+2025-07-06 18:39:23,969 INFO: Subtracted blank for Nitrophenol
+2025-07-06 18:39:23,969 INFO: Wrote thermogram CSV: 20250609_CyI_Quartz_24h_16d_NO3-.mzML_Nitrophenol.csv
+2025-07-06 18:39:23,969 INFO: Integrated signal for Nitrophenol in 20250609_CyI_Quartz_24h_16d_NO3-.mzML: nan
+2025-07-06 18:39:23,969 INFO: Subtracted blank for Acetic Acid
+2025-07-06 18:39:23,969 INFO: Wrote thermogram CSV: 20250609_CyI_Quartz_24h_16d_NO3-.mzML_Acetic_Acid.csv
+2025-07-06 18:39:23,969 INFO: Integrated signal for Acetic Acid in 20250609_CyI_Quartz_24h_16d_NO3-.mzML: nan
+2025-07-06 18:39:23,970 INFO: Exported spectra & peaks for 20250609_CyI_Quartz_24h_16d_NO3-.mzML
+2025-07-06 18:39:24,219 INFO: 
+=== Pipeline complete ===
+
+2025-07-06 18:56:50,347 INFO: 
+=== Starting parallel processing ===
+
+2025-07-06 18:56:59,324 INFO: === Processing sample 20250610_CyI_TCM_24h_15d_NO3-.mzML ===
+2025-07-06 18:56:59,324 INFO: Indexed sample: 20250610_CyI_TCM_24h_15d_NO3-.mzML.gz
+2025-07-06 18:56:59,324 INFO: Sample charger baseline = 16614924.6
+2025-07-06 18:56:59,325 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 18:56:59,325 INFO: Wrote thermogram CSV: 20250610_CyI_TCM_24h_15d_NO3-.mzML_Sulfuric_Acid.csv
+2025-07-06 18:56:59,325 INFO: Integrated signal for Sulfuric Acid in 20250610_CyI_TCM_24h_15d_NO3-.mzML: -0.001601
+2025-07-06 18:56:59,325 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 18:56:59,325 INFO: Wrote thermogram CSV: 20250610_CyI_TCM_24h_15d_NO3-.mzML_Methanesulfonic_Acid.csv
+2025-07-06 18:56:59,326 INFO: Integrated signal for Methanesulfonic Acid in 20250610_CyI_TCM_24h_15d_NO3-.mzML: 0.000393
+2025-07-06 18:56:59,326 INFO: Subtracted blank for Iodic Acid
+2025-07-06 18:56:59,326 INFO: Wrote thermogram CSV: 20250610_CyI_TCM_24h_15d_NO3-.mzML_Iodic_Acid.csv
+2025-07-06 18:56:59,326 INFO: Integrated signal for Iodic Acid in 20250610_CyI_TCM_24h_15d_NO3-.mzML: 0.000000
+2025-07-06 18:56:59,326 INFO: Subtracted blank for Malonic Acid
+2025-07-06 18:56:59,326 INFO: Wrote thermogram CSV: 20250610_CyI_TCM_24h_15d_NO3-.mzML_Malonic_Acid.csv
+2025-07-06 18:56:59,327 INFO: Integrated signal for Malonic Acid in 20250610_CyI_TCM_24h_15d_NO3-.mzML: 0.000712
+2025-07-06 18:56:59,327 INFO: Subtracted blank for Nitrophenol
+2025-07-06 18:56:59,327 INFO: Wrote thermogram CSV: 20250610_CyI_TCM_24h_15d_NO3-.mzML_Nitrophenol.csv
+2025-07-06 18:56:59,327 INFO: Integrated signal for Nitrophenol in 20250610_CyI_TCM_24h_15d_NO3-.mzML: 0.100347
+2025-07-06 18:56:59,327 INFO: Subtracted blank for Acetic Acid
+2025-07-06 18:56:59,327 INFO: Wrote thermogram CSV: 20250610_CyI_TCM_24h_15d_NO3-.mzML_Acetic_Acid.csv
+2025-07-06 18:56:59,327 INFO: Integrated signal for Acetic Acid in 20250610_CyI_TCM_24h_15d_NO3-.mzML: -0.069284
+2025-07-06 18:56:59,327 INFO: Exported spectra & peaks for 20250610_CyI_TCM_24h_15d_NO3-.mzML
+2025-07-06 18:57:00,588 INFO: === Processing sample 20250609_CyI_Quartz_24h_16d_NO3-.mzML ===
+2025-07-06 18:57:00,588 INFO: Indexed sample: 20250609_CyI_Quartz_24h_16d_NO3-.mzML.gz
+2025-07-06 18:57:00,588 INFO: Sample charger baseline = 13710821.4
+2025-07-06 18:57:00,588 INFO: Subtracted blank for Sulfuric Acid
+2025-07-06 18:57:00,588 INFO: Wrote thermogram CSV: 20250609_CyI_Quartz_24h_16d_NO3-.mzML_Sulfuric_Acid.csv
+2025-07-06 18:57:00,588 INFO: Integrated signal for Sulfuric Acid in 20250609_CyI_Quartz_24h_16d_NO3-.mzML: 0.000038
+2025-07-06 18:57:00,588 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-06 18:57:00,588 INFO: Wrote thermogram CSV: 20250609_CyI_Quartz_24h_16d_NO3-.mzML_Methanesulfonic_Acid.csv
+2025-07-06 18:57:00,588 INFO: Integrated signal for Methanesulfonic Acid in 20250609_CyI_Quartz_24h_16d_NO3-.mzML: 0.010589
+2025-07-06 18:57:00,588 INFO: Subtracted blank for Iodic Acid
+2025-07-06 18:57:00,588 INFO: Wrote thermogram CSV: 20250609_CyI_Quartz_24h_16d_NO3-.mzML_Iodic_Acid.csv
+2025-07-06 18:57:00,589 INFO: Integrated signal for Iodic Acid in 20250609_CyI_Quartz_24h_16d_NO3-.mzML: 0.000000
+2025-07-06 18:57:00,589 INFO: Subtracted blank for Malonic Acid
+2025-07-06 18:57:00,590 INFO: Wrote thermogram CSV: 20250609_CyI_Quartz_24h_16d_NO3-.mzML_Malonic_Acid.csv
+2025-07-06 18:57:00,590 INFO: Integrated signal for Malonic Acid in 20250609_CyI_Quartz_24h_16d_NO3-.mzML: 0.018773
+2025-07-06 18:57:00,590 INFO: Subtracted blank for Nitrophenol
+2025-07-06 18:57:00,590 INFO: Wrote thermogram CSV: 20250609_CyI_Quartz_24h_16d_NO3-.mzML_Nitrophenol.csv
+2025-07-06 18:57:00,590 INFO: Integrated signal for Nitrophenol in 20250609_CyI_Quartz_24h_16d_NO3-.mzML: 0.017188
+2025-07-06 18:57:00,590 INFO: Subtracted blank for Acetic Acid
+2025-07-06 18:57:00,590 INFO: Wrote thermogram CSV: 20250609_CyI_Quartz_24h_16d_NO3-.mzML_Acetic_Acid.csv
+2025-07-06 18:57:00,590 INFO: Integrated signal for Acetic Acid in 20250609_CyI_Quartz_24h_16d_NO3-.mzML: -0.068607
+2025-07-06 18:57:00,590 INFO: Exported spectra & peaks for 20250609_CyI_Quartz_24h_16d_NO3-.mzML
+2025-07-06 18:57:00,859 INFO: 
+=== Pipeline complete ===
+
+2025-07-09 16:36:43,456 INFO: 
+=== Starting parallel processing ===
+
+2025-07-09 16:36:50,634 INFO: === Processing sample 20250707_CyI_S7.1_720min_direct_AMNO.mzML ===
+2025-07-09 16:36:50,634 INFO: Indexed sample: 20250707_CyI_S7.1_720min_direct_AMNO.mzML.gz
+2025-07-09 16:36:50,634 INFO: Sample charger baseline = 5758578.1
+2025-07-09 16:36:50,634 INFO: Subtracted blank for Sulfuric Acid
+2025-07-09 16:36:50,634 INFO: Wrote thermogram CSV: 20250707_CyI_S7.1_720min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-09 16:36:50,634 INFO: Integrated signal for Sulfuric Acid in 20250707_CyI_S7.1_720min_direct_AMNO.mzML: -0.001933
+2025-07-09 16:36:50,634 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-09 16:36:50,634 INFO: Wrote thermogram CSV: 20250707_CyI_S7.1_720min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-09 16:36:50,634 INFO: Integrated signal for Methanesulfonic Acid in 20250707_CyI_S7.1_720min_direct_AMNO.mzML: 0.006279
+2025-07-09 16:36:50,634 INFO: Subtracted blank for Iodic Acid
+2025-07-09 16:36:50,634 INFO: Wrote thermogram CSV: 20250707_CyI_S7.1_720min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-09 16:36:50,634 INFO: Integrated signal for Iodic Acid in 20250707_CyI_S7.1_720min_direct_AMNO.mzML: 0.000000
+2025-07-09 16:36:50,634 INFO: Subtracted blank for Malonic Acid
+2025-07-09 16:36:50,634 INFO: Wrote thermogram CSV: 20250707_CyI_S7.1_720min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-09 16:36:50,634 INFO: Integrated signal for Malonic Acid in 20250707_CyI_S7.1_720min_direct_AMNO.mzML: 0.022799
+2025-07-09 16:36:50,634 INFO: Subtracted blank for Nitrophenol
+2025-07-09 16:36:50,634 INFO: Wrote thermogram CSV: 20250707_CyI_S7.1_720min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-09 16:36:50,634 INFO: Integrated signal for Nitrophenol in 20250707_CyI_S7.1_720min_direct_AMNO.mzML: 0.007667
+2025-07-09 16:36:50,634 INFO: Subtracted blank for Acetic Acid
+2025-07-09 16:36:50,634 INFO: Wrote thermogram CSV: 20250707_CyI_S7.1_720min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-09 16:36:50,634 INFO: Integrated signal for Acetic Acid in 20250707_CyI_S7.1_720min_direct_AMNO.mzML: -0.062826
+2025-07-09 16:36:50,634 INFO: Exported spectra & peaks for 20250707_CyI_S7.1_720min_direct_AMNO.mzML
+2025-07-09 16:36:51,074 INFO: === Processing sample 20250707_CyI_S7.2_720min_direct_AMNO.mzML ===
+2025-07-09 16:36:51,074 INFO: Indexed sample: 20250707_CyI_S7.2_720min_direct_AMNO.mzML.gz
+2025-07-09 16:36:51,074 INFO: Sample charger baseline = 21070716.3
+2025-07-09 16:36:51,074 INFO: Subtracted blank for Sulfuric Acid
+2025-07-09 16:36:51,074 INFO: Wrote thermogram CSV: 20250707_CyI_S7.2_720min_direct_AMNO.mzML_Sulfuric_Acid.csv
+2025-07-09 16:36:51,074 INFO: Integrated signal for Sulfuric Acid in 20250707_CyI_S7.2_720min_direct_AMNO.mzML: 0.000906
+2025-07-09 16:36:51,074 INFO: Subtracted blank for Methanesulfonic Acid
+2025-07-09 16:36:51,074 INFO: Wrote thermogram CSV: 20250707_CyI_S7.2_720min_direct_AMNO.mzML_Methanesulfonic_Acid.csv
+2025-07-09 16:36:51,074 INFO: Integrated signal for Methanesulfonic Acid in 20250707_CyI_S7.2_720min_direct_AMNO.mzML: 0.004187
+2025-07-09 16:36:51,074 INFO: Subtracted blank for Iodic Acid
+2025-07-09 16:36:51,074 INFO: Wrote thermogram CSV: 20250707_CyI_S7.2_720min_direct_AMNO.mzML_Iodic_Acid.csv
+2025-07-09 16:36:51,074 INFO: Integrated signal for Iodic Acid in 20250707_CyI_S7.2_720min_direct_AMNO.mzML: 0.000000
+2025-07-09 16:36:51,074 INFO: Subtracted blank for Malonic Acid
+2025-07-09 16:36:51,074 INFO: Wrote thermogram CSV: 20250707_CyI_S7.2_720min_direct_AMNO.mzML_Malonic_Acid.csv
+2025-07-09 16:36:51,074 INFO: Integrated signal for Malonic Acid in 20250707_CyI_S7.2_720min_direct_AMNO.mzML: 0.027885
+2025-07-09 16:36:51,074 INFO: Subtracted blank for Nitrophenol
+2025-07-09 16:36:51,074 INFO: Wrote thermogram CSV: 20250707_CyI_S7.2_720min_direct_AMNO.mzML_Nitrophenol.csv
+2025-07-09 16:36:51,074 INFO: Integrated signal for Nitrophenol in 20250707_CyI_S7.2_720min_direct_AMNO.mzML: 0.000621
+2025-07-09 16:36:51,074 INFO: Subtracted blank for Acetic Acid
+2025-07-09 16:36:51,074 INFO: Wrote thermogram CSV: 20250707_CyI_S7.2_720min_direct_AMNO.mzML_Acetic_Acid.csv
+2025-07-09 16:36:51,074 INFO: Integrated signal for Acetic Acid in 20250707_CyI_S7.2_720min_direct_AMNO.mzML: -0.066162
+2025-07-09 16:36:51,074 INFO: Exported spectra & peaks for 20250707_CyI_S7.2_720min_direct_AMNO.mzML
+2025-07-09 16:36:51,373 INFO: 
+=== Pipeline complete ===
+
